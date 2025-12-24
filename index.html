@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dapur Orange | Cita Rasa Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .orange-gradient {
+            background: linear-gradient(135deg, #ffedd5 0%, #ffedd5 100%);
+        }
+
+        .back-to-top {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header / Navbar -->
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-orange-500 p-2 rounded-lg text-white">
+                    <i data-lucide="utensils-crosses"></i>
+                </div>
+                <span class="text-2xl font-bold text-orange-600 tracking-tight">DapurOrange</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <ul class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <li><a href="#home" class="hover:text-orange-500 transition">Beranda</a></li>
+                <li><a href="#about" class="hover:text-orange-500 transition">Tentang</a></li>
+                <li><a href="#services" class="hover:text-orange-500 transition">Layanan</a></li>
+                <li><a href="#menu" class="hover:text-orange-500 transition">Menu</a></li>
+                <li><a href="#pricing" class="hover:text-orange-500 transition">Harga</a></li>
+                <li><a href="#blog" class="hover:text-orange-500 transition">Blog</a></li>
+            </ul>
+
+            <a href="#contact" class="hidden lg:block bg-orange-500 hover:bg-orange-600 text-white px-6 py-2.5 rounded-full font-bold transition shadow-lg shadow-orange-200">
+                Pesan Sekarang
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="lg:hidden text-slate-800">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="pt-32 pb-20 orange-gradient overflow-hidden">
+        <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2 space-y-8">
+                <span class="inline-block px-4 py-1.5 bg-orange-100 text-orange-600 rounded-full text-sm font-bold tracking-wide">RAJA KULINER ORANGE</span>
+                <h1 class="text-5xl lg:text-7xl font-bold leading-tight">Lezatnya <span class="text-orange-500">Masakan Rumah</span> di Meja Anda.</h1>
+                <p class="text-lg text-slate-600 max-w-lg leading-relaxed">Nikmati hidangan sehat dan lezat yang diolah oleh koki profesional menggunakan bahan-bahan organik segar setiap hari.</p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <button class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-full font-bold transition flex items-center gap-2 shadow-xl shadow-orange-200">
+                        Lihat Menu <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </button>
+                    <button class="bg-white hover:bg-slate-50 text-slate-800 px-8 py-4 rounded-full font-bold transition border border-slate-200">
+                        Testimoni Kami
+                    </button>
+                </div>
+            </div>
+            <div class="lg:w-1/2 relative">
+                <div class="absolute -z-10 w-[500px] h-[500px] bg-orange-300 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"></div>
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=800" alt="Mangkuk Makanan Sehat" class="rounded-[2.5rem] shadow-2xl transform hover:scale-105 transition duration-500">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row-reverse items-center gap-16">
+                <div class="lg:w-1/2 space-y-6">
+                    <h2 class="text-orange-500 font-bold uppercase tracking-widest text-sm">Tentang Kami</h2>
+                    <h3 class="text-4xl font-bold">Tradisi Rasa Sejak 2010</h3>
+                    <p class="text-slate-600 leading-relaxed">Berawal dari dapur kecil di sudut kota, DapurOrange tumbuh menjadi destinasi favorit pecinta kuliner. Kami percaya bahwa makanan enak bermula dari bahan yang jujur dan kasih sayang dalam memasak.</p>
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="flex items-start gap-3">
+                            <div class="text-orange-500"><i data-lucide="check-circle-2"></i></div>
+                            <div>
+                                <h4 class="font-bold">100% Organik</h4>
+                                <p class="text-sm text-slate-500">Bahan segar dari petani.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="text-orange-500"><i data-lucide="check-circle-2"></i></div>
+                            <div>
+                                <h4 class="font-bold">Koki Ahli</h4>
+                                <p class="text-sm text-slate-500">Berpengalaman internasional.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800" alt="Proses Memasak" class="rounded-3xl shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-orange-500 font-bold mb-4">Layanan Kami</h2>
+            <h3 class="text-4xl font-bold mb-16">Apa yang Kami Tawarkan?</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-orange-500 group-hover:text-white transition">
+                        <i data-lucide="truck"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Pengiriman Cepat</h4>
+                    <p class="text-slate-500 italic">Maksimal 30 menit sampai ke pintu rumah Anda dalam kondisi hangat.</p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-orange-500 group-hover:text-white transition">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Katering Event</h4>
+                    <p class="text-slate-500">Penyedia hidangan berkelas untuk pernikahan, ulang tahun, dan kantor.</p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-orange-500 group-hover:text-white transition">
+                        <i data-lucide="coffee"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Dine-in Nyaman</h4>
+                    <p class="text-slate-500">Suasana restoran yang hangat dengan pelayanan ramah bintang lima.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-24 bg-orange-600 text-white overflow-hidden relative">
+        <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2">
+                <h2 class="text-4xl font-bold mb-8">Kenapa Pilih DapurOrange?</h2>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="bg-orange-400 p-3 rounded-full h-fit"><i data-lucide="shield-check"></i></div>
+                        <div>
+                            <h5 class="font-bold text-xl mb-1">Jaminan Kebersihan</h5>
+                            <p class="text-orange-100">Dapur kami memenuhi standar sanitasi internasional HACCP.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="bg-orange-400 p-3 rounded-full h-fit"><i data-lucide="zap"></i></div>
+                        <div>
+                            <h5 class="font-bold text-xl mb-1">Pemesanan Instan</h5>
+                            <p class="text-orange-100">Aplikasi mobile yang memudahkan Anda memesan dalam 3 klik.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="bg-orange-400 p-3 rounded-full h-fit"><i data-lucide="heart"></i></div>
+                        <div>
+                            <h5 class="font-bold text-xl mb-1">Menu Customizable</h5>
+                            <p class="text-orange-100">Sesuaikan tingkat pedas atau alergi sesuai keinginan Anda.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/2">
+                <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&q=80&w=800" alt="Interior Restoran" class="rounded-3xl shadow-2xl border-4 border-orange-400">
+            </div>
+        </div>
+    </section>
+
+    <!-- Project / Menu Section -->
+    <section id="menu" class="py-24">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-orange-500 font-bold mb-4 uppercase tracking-tighter">Menu Favorit</h2>
+            <h3 class="text-4xl font-bold mb-16">Pilihan Terbaik Kami</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Item 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=400" alt="Salad Organik" class="h-56 w-full object-cover">
+                    <div class="p-6">
+                        <h4 class="font-bold text-lg mb-2">Salad Organik Mix</h4>
+                        <div class="flex justify-between items-center text-orange-600 font-bold">
+                            <span>Rp 45.000</span>
+                            <button class="bg-orange-100 p-2 rounded-full hover:bg-orange-500 hover:text-white transition"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=400" alt="Burger Premium" class="h-56 w-full object-cover">
+                    <div class="p-6">
+                        <h4 class="font-bold text-lg mb-2">Burger Wagyu BBQ</h4>
+                        <div class="flex justify-between items-center text-orange-600 font-bold">
+                            <span>Rp 85.000</span>
+                            <button class="bg-orange-100 p-2 rounded-full hover:bg-orange-500 hover:text-white transition"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&q=80&w=400" alt="Steak Sapi" class="h-56 w-full object-cover">
+                    <div class="p-6">
+                        <h4 class="font-bold text-lg mb-2">Steak Sirloin</h4>
+                        <div class="flex justify-between items-center text-orange-600 font-bold">
+                            <span>Rp 120.000</span>
+                            <button class="bg-orange-100 p-2 rounded-full hover:bg-orange-500 hover:text-white transition"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=400" alt="Pizza" class="h-56 w-full object-cover">
+                    <div class="p-6">
+                        <h4 class="font-bold text-lg mb-2">Pizza Margherita</h4>
+                        <div class="flex justify-between items-center text-orange-600 font-bold">
+                            <span>Rp 65.000</span>
+                            <button class="bg-orange-100 p-2 rounded-full hover:bg-orange-500 hover:text-white transition"><i data-lucide="shopping-cart" class="w-4 h-4"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-orange-500 font-bold mb-4">Tim Kami</h2>
+            <h3 class="text-4xl font-bold mb-16">Dibalik Kelezatan Makanan</h3>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1583394293214-28dea15ee548?auto=format&fit=crop&q=80&w=300" class="w-48 h-48 rounded-full object-cover mx-auto mb-6 grayscale hover:grayscale-0 transition duration-500">
+                    <h5 class="text-xl font-bold">Chef Marco</h5>
+                    <p class="text-orange-500 font-medium">Head Chef</p>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1595273670150-db0c3c690f1d?auto=format&fit=crop&q=80&w=300" class="w-48 h-48 rounded-full object-cover mx-auto mb-6 grayscale hover:grayscale-0 transition duration-500">
+                    <h5 class="text-xl font-bold">Sarah Jane</h5>
+                    <p class="text-orange-500 font-medium">Pastry Specialist</p>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1577214495773-ca70c551275d?auto=format&fit=crop&q=80&w=300" class="w-48 h-48 rounded-full object-cover mx-auto mb-6 grayscale hover:grayscale-0 transition duration-500">
+                    <h5 class="text-xl font-bold">Andi Wijaya</h5>
+                    <p class="text-orange-500 font-medium">Kitchen Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-orange-500 font-bold mb-4 tracking-widest uppercase">Paket Berlangganan</h2>
+            <h3 class="text-4xl font-bold mb-16">Hemat Lebih Banyak</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200">
+                    <h4 class="text-xl font-bold mb-4">Harian</h4>
+                    <div class="text-4xl font-bold mb-6 text-orange-500">Rp 50k <span class="text-sm text-slate-400">/hari</span></div>
+                    <ul class="space-y-4 text-left mb-8">
+                        <li class="flex items-center gap-2 text-sm"><i data-lucide="check" class="text-green-500 w-4"></i> 1x Makan Siang/Malam</li>
+                        <li class="flex items-center gap-2 text-sm"><i data-lucide="check" class="text-green-500 w-4"></i> Gratis Ongkir (5km)</li>
+                        <li class="flex items-center gap-2 text-sm"><i data-lucide="check" class="text-green-500 w-4"></i> Alat Makan Eco-friendly</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-full border-2 border-orange-500 text-orange-500 font-bold hover:bg-orange-500 hover:text-white transition">Pilih Paket</button>
+                </div>
+                <div class="bg-orange-500 p-8 rounded-3xl text-white transform scale-105 shadow-2xl shadow-orange-300 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-orange-400 px-4 py-1 text-xs font-bold uppercase rounded-bl-xl">Best Seller</div>
+                    <h4 class="text-xl font-bold mb-4">Mingguan</h4>
+                    <div class="text-4xl font-bold mb-6">Rp 300k <span class="text-sm text-orange-100">/minggu</span></div>
+                    <ul class="space-y-4 text-left mb-8">
+                        <li class="flex items-center gap-2 text-sm"><i data-lucide="check" class="w-4"></i> 7x Makan Siang & Malam</li>
+                        <li class="flex items-center gap-2 text-sm"><i data-lucide="check" class="w-4"></i> Prioritas Pengiriman</li>
+                        <li class="flex items-center gap-2 text-sm"><i data-lucide="check" class="w-4"></i> Gratis 1 Minuman/hari</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-full bg-white text-orange-600 font-bold hover:bg-slate-50 transition">Pilih Paket</button>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-slate-200">
+                    <h4 class="text-xl font-bold mb-4">Bulanan</h4>
+                    <div class="text-4xl font-bold mb-6 text-orange-500">Rp 1.1jt <span class="text-sm text-slate-400">/bulan</span></div>
+                    <ul class="space-y-4 text-left mb-8">
+                        <li class="flex items-center gap-2 text-sm"><i data-lucide="check" class="text-green-500 w-4"></i> Full 30 Hari Katering</li>
+                        <li class="flex items-center gap-2 text-sm"><i data-lucide="check" class="text-green-500 w-4"></i> Konsultasi Gizi</li>
+                        <li class="flex items-center gap-2 text-sm"><i data-lucide="check" class="text-green-500 w-4"></i> Diskon Event 15%</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-full border-2 border-orange-500 text-orange-500 font-bold hover:bg-orange-500 hover:text-white transition">Pilih Paket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 bg-white overflow-hidden">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-orange-500 font-bold mb-4">Suara Pelanggan</h2>
+            <h3 class="text-4xl font-bold mb-16">Ulasan Bintang 5</h3>
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="bg-slate-50 p-8 rounded-3xl text-left border-l-4 border-orange-500">
+                    <div class="flex text-orange-400 mb-4"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                    <p class="text-slate-600 italic mb-6">"Gila sih! Burgernya bener-bener juicy dan kentangnya masih krispi pas sampai di kantor. Recommended banget!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-slate-200 rounded-full"></div>
+                        <div>
+                            <h6 class="font-bold text-sm">Rian Pratama</h6>
+                            <p class="text-xs text-slate-400">Karyawan Swasta</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-3xl text-left border-l-4 border-orange-500">
+                    <div class="flex text-orange-400 mb-4"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                    <p class="text-slate-600 italic mb-6">"Catering mingguannya ngebantu banget buat saya yang sibuk tapi tetap mau makan sehat tanpa ribet."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-slate-200 rounded-full"></div>
+                        <div>
+                            <h6 class="font-bold text-sm">Amelia Putri</h6>
+                            <p class="text-xs text-slate-400">Freelancer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <h2 class="text-3xl font-bold text-center mb-12">Pertanyaan Umum (FAQ)</h2>
+            <div class="space-y-4">
+                <details class="group bg-white rounded-2xl p-6 shadow-sm cursor-pointer open:ring-1 open:ring-orange-500 transition" open>
+                    <summary class="flex justify-between items-center font-bold text-lg list-none">
+                        Apakah melayani area luar kota?
+                        <span class="group-open:rotate-180 transition-transform"><i data-lucide="chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-slate-500">Saat ini kami hanya melayani pengiriman di area Jakarta dan sekitarnya (Jabodetabek) untuk menjaga kualitas kesegaran makanan.</p>
+                </details>
+                <details class="group bg-white rounded-2xl p-6 shadow-sm cursor-pointer open:ring-1 open:ring-orange-500 transition">
+                    <summary class="flex justify-between items-center font-bold text-lg list-none">
+                        Bahan apa yang digunakan?
+                        <span class="group-open:rotate-180 transition-transform"><i data-lucide="chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-slate-500">Kami menggunakan 100% bahan segar lokal tanpa pengawet dan MSG tambahan dalam setiap masakan kami.</p>
+                </details>
+                <details class="group bg-white rounded-2xl p-6 shadow-sm cursor-pointer open:ring-1 open:ring-orange-500 transition">
+                    <summary class="flex justify-between items-center font-bold text-lg list-none">
+                        Bagaimana cara pembatalan pesanan?
+                        <span class="group-open:rotate-180 transition-transform"><i data-lucide="chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-slate-500">Pembatalan pesanan dapat dilakukan maksimal 2 jam sebelum waktu pengiriman melalui layanan WhatsApp Customer Service kami.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div class="text-left">
+                    <h2 class="text-orange-500 font-bold mb-2">Blog Kuliner</h2>
+                    <h3 class="text-4xl font-bold">Wawasan dari Dapur</h3>
+                </div>
+                <a href="#" class="text-orange-500 font-bold hover:underline">Lihat Semua Artikel</a>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <article class="group cursor-pointer">
+                    <div class="rounded-3xl overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&q=80&w=400" alt="Blog 1" class="group-hover:scale-110 transition duration-500 h-64 w-full object-cover">
+                    </div>
+                    <span class="text-orange-500 text-sm font-bold">Resep & Tips</span>
+                    <h4 class="text-xl font-bold mt-2 group-hover:text-orange-500 transition">Rahasia Dibalik Bumbu Rendang yang Meresap Sempurna</h4>
+                    <p class="text-slate-500 mt-3 text-sm">Pelajari bagaimana teknik slow-cooking membuat daging semakin empuk dan bumbu meresap...</p>
+                </article>
+                <article class="group cursor-pointer">
+                    <div class="rounded-3xl overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=400" alt="Blog 2" class="group-hover:scale-110 transition duration-500 h-64 w-full object-cover">
+                    </div>
+                    <span class="text-orange-500 text-sm font-bold">Gaya Hidup</span>
+                    <h4 class="text-xl font-bold mt-2 group-hover:text-orange-500 transition">5 Manfaat Makan Sayur Organik Untuk Tubuh</h4>
+                    <p class="text-slate-500 mt-3 text-sm">Kenapa harus organik? Temukan perbedaan signifikan nutrisi pada sayuran tanpa pestisida...</p>
+                </article>
+                <article class="group cursor-pointer">
+                    <div class="rounded-3xl overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=400" alt="Blog 3" class="group-hover:scale-110 transition duration-500 h-64 w-full object-cover">
+                    </div>
+                    <span class="text-orange-500 text-sm font-bold">Berita</span>
+                    <h4 class="text-xl font-bold mt-2 group-hover:text-orange-500 transition">Menu Musim Semi: Kesegaran Buah Beri Dalam Salad</h4>
+                    <p class="text-slate-500 mt-3 text-sm">Hanya tersedia bulan ini! Nikmati perpaduan unik asam manis dalam menu terbaru kami...</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white border-t border-slate-100">
+        <div class="container mx-auto px-6">
+            <div class="bg-orange-50 rounded-[3rem] p-12 lg:p-20 flex flex-col lg:flex-row gap-16">
+                <div class="lg:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6">Hubungi Kami</h2>
+                    <p class="text-slate-600 mb-8">Punya pertanyaan atau ingin reservasi tempat? Tim kami siap membantu Anda 24/7.</p>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-orange-200 p-3 rounded-full text-orange-600"><i data-lucide="phone"></i></div>
+                            <span class="font-bold">+62 812-3456-7890</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="bg-orange-200 p-3 rounded-full text-orange-600"><i data-lucide="mail"></i></div>
+                            <span class="font-bold">halo@dapurorange.com</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="bg-orange-200 p-3 rounded-full text-orange-600"><i data-lucide="map-pin"></i></div>
+                            <span class="font-bold">Jl. Rasa Nikmat No. 12, Jakarta Selatan</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <form class="space-y-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <input type="text" placeholder="Nama Lengkap" class="w-full p-4 rounded-2xl border-none focus:ring-2 focus:ring-orange-500 shadow-sm">
+                            <input type="email" placeholder="Email" class="w-full p-4 rounded-2xl border-none focus:ring-2 focus:ring-orange-500 shadow-sm">
+                        </div>
+                        <input type="text" placeholder="Subjek" class="w-full p-4 rounded-2xl border-none focus:ring-2 focus:ring-orange-500 shadow-sm">
+                        <textarea rows="4" placeholder="Pesan Anda" class="w-full p-4 rounded-2xl border-none focus:ring-2 focus:ring-orange-500 shadow-sm"></textarea>
+                        <button class="w-full bg-orange-600 hover:bg-orange-700 text-white py-4 rounded-2xl font-bold shadow-xl shadow-orange-200 transition">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6 text-orange-500">
+                        <i data-lucide="utensils-crosses"></i>
+                        <span class="text-2xl font-bold tracking-tight text-white">DapurOrange</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Membawa cita rasa premium ke setiap rumah. Kualitas adalah prioritas utama kami dalam setiap sajian.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-orange-500 transition"><i data-lucide="instagram" class="w-5"></i></a>
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-orange-500 transition"><i data-lucide="facebook" class="w-5"></i></a>
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-orange-500 transition"><i data-lucide="twitter" class="w-5"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-6">Navigasi</h5>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li><a href="#about" class="hover:text-orange-500 transition">Tentang Kami</a></li>
+                        <li><a href="#menu" class="hover:text-orange-500 transition">Menu Kami</a></li>
+                        <li><a href="#services" class="hover:text-orange-500 transition">Layanan</a></li>
+                        <li><a href="#pricing" class="hover:text-orange-500 transition">Paket Harga</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-6">Dukungan</h5>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li><a href="#" class="hover:text-orange-500 transition">Pusat Bantuan</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Syarat & Ketentuan</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Kontak CS</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-6">Newsletter</h5>
+                    <p class="text-slate-400 text-sm mb-4">Dapatkan info promo mingguan langsung di email Anda.</p>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Email Anda" class="bg-slate-800 border-none rounded-lg p-2 text-sm w-full focus:ring-1 focus:ring-orange-500">
+                        <button class="bg-orange-500 p-2 rounded-lg"><i data-lucide="send" class="w-5"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-12 border-t border-slate-800 text-center text-slate-500 text-xs">
+                &copy; 2024 DapurOrange Kuliner Nusantara. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top fixed bottom-8 right-8 bg-orange-500 text-white w-12 h-12 rounded-full shadow-2xl flex items-center justify-center hover:bg-orange-600 transform hover:scale-110 transition z-50">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Back to Top functionality
+        const backToTopBtn = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 400) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Simple Mobile Menu Toggle logic
+        const mobileToggle = document.querySelector('button.lg\\:hidden');
+        mobileToggle.addEventListener('click', () => {
+            // Minimalist logic for demo: scroll to contact
+            document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
